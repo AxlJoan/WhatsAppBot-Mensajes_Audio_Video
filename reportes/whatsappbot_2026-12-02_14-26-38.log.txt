@@ -1,0 +1,113 @@
+2026-12-02 14:26:38 | INFO | MainThread | ============================================================
+2026-12-02 14:26:38 | INFO | MainThread | INICIO DE EJECUCIÓN DE WHATSAPP BOT
+2026-12-02 14:26:38 | INFO | MainThread | Directorio del programa: C:\Users\pc001\Downloads\programa154\WhatsAppBot
+2026-12-02 14:26:38 | INFO | MainThread | Archivo de registro: C:\Users\pc001\Downloads\programa154\WhatsAppBot\logs\whatsappbot_2026-12-02_14-26-38.log
+2026-12-02 14:26:38 | INFO | MainThread | ============================================================
+2026-12-02 14:27:49 | ERROR | Worker-9887bb443045385843 | Error reabriendo WhatsApp en dispositivo 9887bb443045385843
+Traceback (most recent call last):
+  File "whatsapp\chats.py", line 450, in reabrir_whatsapp
+  File "selenium\webdriver\support\wait.py", line 121, in until
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (file:///C:/Users/pc001/Downloads/programa154/WhatsAppBot/runtime/appium/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/build/lib/commands/find.js:54:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async AndroidUiautomator2Driver.findElOrElsWithProcessing (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\commands\find.js:12:16)
+    at async AndroidUiautomator2Driver.findElement (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\commands\find.js:37:16)
+    at async runCommandPromise (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:119:24)
+2026-12-02 14:27:49 | ERROR | Worker-9888204639325a4953 | Error reabriendo WhatsApp en dispositivo 9888204639325a4953
+Traceback (most recent call last):
+  File "whatsapp\chats.py", line 450, in reabrir_whatsapp
+  File "selenium\webdriver\support\wait.py", line 121, in until
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (file:///C:/Users/pc001/Downloads/programa154/WhatsAppBot/runtime/appium/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/build/lib/commands/find.js:54:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async AndroidUiautomator2Driver.findElOrElsWithProcessing (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\commands\find.js:12:16)
+    at async AndroidUiautomator2Driver.findElement (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\commands\find.js:37:16)
+    at async runCommandPromise (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:119:24)
+2026-12-02 14:27:49 | ERROR | Worker-98877b454442503145 | Error reabriendo WhatsApp en dispositivo 98877b454442503145
+Traceback (most recent call last):
+  File "whatsapp\chats.py", line 450, in reabrir_whatsapp
+  File "selenium\webdriver\support\wait.py", line 121, in until
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (file:///C:/Users/pc001/Downloads/programa154/WhatsAppBot/runtime/appium/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/build/lib/commands/find.js:54:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async AndroidUiautomator2Driver.findElOrElsWithProcessing (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\commands\find.js:12:16)
+    at async AndroidUiautomator2Driver.findElement (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\commands\find.js:37:16)
+    at async runCommandPromise (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:119:24)
+2026-12-02 15:48:40 | ERROR | Worker-9888204639325a4953 | Error reabriendo WhatsApp en dispositivo 9888204639325a4953
+Traceback (most recent call last):
+  File "whatsapp\chats.py", line 450, in reabrir_whatsapp
+  File "selenium\webdriver\support\wait.py", line 121, in until
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (file:///C:/Users/pc001/Downloads/programa154/WhatsAppBot/runtime/appium/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/build/lib/commands/find.js:54:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async AndroidUiautomator2Driver.findElOrElsWithProcessing (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\commands\find.js:12:16)
+    at async AndroidUiautomator2Driver.findElement (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\commands\find.js:37:16)
+    at async runCommandPromise (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:119:24)
+2026-12-02 15:48:40 | ERROR | Worker-9887bb443045385843 | Error reabriendo WhatsApp en dispositivo 9887bb443045385843
+Traceback (most recent call last):
+  File "whatsapp\chats.py", line 450, in reabrir_whatsapp
+  File "selenium\webdriver\support\wait.py", line 121, in until
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (file:///C:/Users/pc001/Downloads/programa154/WhatsAppBot/runtime/appium/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/build/lib/commands/find.js:54:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async AndroidUiautomator2Driver.findElOrElsWithProcessing (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\commands\find.js:12:16)
+    at async AndroidUiautomator2Driver.findElement (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\commands\find.js:37:16)
+    at async runCommandPromise (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:119:24)
+2026-12-02 15:48:40 | ERROR | Worker-98877b454442503145 | Error reabriendo WhatsApp en dispositivo 98877b454442503145
+Traceback (most recent call last):
+  File "whatsapp\chats.py", line 450, in reabrir_whatsapp
+  File "selenium\webdriver\support\wait.py", line 121, in until
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (file:///C:/Users/pc001/Downloads/programa154/WhatsAppBot/runtime/appium/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/build/lib/commands/find.js:54:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async AndroidUiautomator2Driver.findElOrElsWithProcessing (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\commands\find.js:12:16)
+    at async AndroidUiautomator2Driver.findElement (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\commands\find.js:37:16)
+    at async runCommandPromise (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:119:24)
+2026-12-03 08:09:10 | ERROR | Worker-9887bb443045385843 | Error reabriendo WhatsApp en dispositivo 9887bb443045385843
+Traceback (most recent call last):
+  File "whatsapp\chats.py", line 450, in reabrir_whatsapp
+  File "selenium\webdriver\support\wait.py", line 121, in until
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (file:///C:/Users/pc001/Downloads/programa154/WhatsAppBot/runtime/appium/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/build/lib/commands/find.js:54:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async AndroidUiautomator2Driver.findElOrElsWithProcessing (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\commands\find.js:12:16)
+    at async AndroidUiautomator2Driver.findElement (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\commands\find.js:37:16)
+    at async runCommandPromise (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:119:24)
+2026-12-03 08:09:10 | ERROR | Worker-98877b454442503145 | Error reabriendo WhatsApp en dispositivo 98877b454442503145
+Traceback (most recent call last):
+  File "whatsapp\chats.py", line 450, in reabrir_whatsapp
+  File "selenium\webdriver\support\wait.py", line 121, in until
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (file:///C:/Users/pc001/Downloads/programa154/WhatsAppBot/runtime/appium/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/build/lib/commands/find.js:54:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async AndroidUiautomator2Driver.findElOrElsWithProcessing (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\commands\find.js:12:16)
+    at async AndroidUiautomator2Driver.findElement (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\commands\find.js:37:16)
+    at async runCommandPromise (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:119:24)
+2026-12-03 08:09:10 | ERROR | Worker-9888204639325a4953 | Error reabriendo WhatsApp en dispositivo 9888204639325a4953
+Traceback (most recent call last):
+  File "whatsapp\chats.py", line 450, in reabrir_whatsapp
+  File "selenium\webdriver\support\wait.py", line 121, in until
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+NoSuchElementError: An element could not be located on the page using the given search parameters.
+    at AndroidUiautomator2Driver.findElOrEls (file:///C:/Users/pc001/Downloads/programa154/WhatsAppBot/runtime/appium/node_modules/appium-uiautomator2-driver/node_modules/appium-android-driver/build/lib/commands/find.js:54:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async AndroidUiautomator2Driver.findElOrElsWithProcessing (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\commands\find.js:12:16)
+    at async AndroidUiautomator2Driver.findElement (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\commands\find.js:37:16)
+    at async runCommandPromise (C:\Users\pc001\Downloads\programa154\WhatsAppBot\runtime\appium\node_modules\appium-uiautomator2-driver\node_modules\@appium\base-driver\build\lib\basedriver\driver.js:119:24)
